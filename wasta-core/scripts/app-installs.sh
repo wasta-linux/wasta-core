@@ -124,13 +124,13 @@ then
     cp $APT_SOURCES $APT_SOURCES.save
 fi
 
-# add LibreOffice 24.2 PPA
-#REPO="wasta-linux-ubuntu-libreoffice-24-2-$SERIES"
+# add LibreOffice 26.8 PPA
+#REPO="wasta-linux-ubuntu-libreoffice-26-8-$SERIES"
 #if ! [ -e $APT_SOURCES_D/$REPO.sources ] \
 #&& ! [ -e $APT_SOURCES_D/$REPO.list ];
 #then
 #    echo
-#    echo "*** Adding LibreOffice 24.2 PPA"
+#    echo "*** Adding LibreOffice 26.8 PPA"
 #    echo
 #
 #    cp $DIR/resources/sources.list.d/$REPO.sources $APT_SOURCES_D/
@@ -147,7 +147,7 @@ fi
 #echo
 #echo "*** Removing Older LibreOffice PPAs"
 #echo
-#rm -f $APT_SOURCES_D/wasta-linux-ubuntu-libreoffice-7-6*
+#rm -f $APT_SOURCES_D/wasta-linux-ubuntu-libreoffice-26-8*
 
 # add Keyman PPA
 REPO="keymanapp-ubuntu-keyman-$SERIES"
@@ -253,7 +253,7 @@ echo
 # hardinfo: system profiler
 # hddtemp: terminal - harddrive temp checker N/A 22.04
 # hfsprogs: for apple hfs compatiblity
-# hplip hplip-plugin: hp printer utility and proprietary plugin
+# hplip: hp printer utility and proprietary plugin
 # htop: process browser
 # httrack: website download utility
 # imagemagick: terminal - image resizing, etc. (needed for nemo resize action)
@@ -278,7 +278,6 @@ echo
 # nethogs: terminal - network monitor showing per application net usage
 # net-tools: terminal - basic utilities like ifconfig
 # pandoc: terminal - general markup converter
-# pinta: MS Paint alternative: more simple for new users than gimp
 # pngcrush: terminal - png size reducer
 # qt5-style-plugins: needed for qt5 / gtk theme compatibility
 # redshift-gtk: redshift for blue light reduction
@@ -322,15 +321,20 @@ echo
 # webp-pixbuf-loader: adds support for webp images (in eye-of-gnome etc)
 # xmlstarlet: terminal - reading / writing to xml files
 # xsltproc: terminal - xslt, xml conversion program
-# youtube-dl: terminal - youtube / video downloads
 # zim: wiki style note taking app
 
 
 # DISABLED temporariliy for Noble
 #apt install \
-#    hplip-plugin \
-#    pinta \
-#    youtube-dl \
+#    webext-ublock-origin-firefox \
+#    gnome-nettool \
+#    neofetch \
+#    qt5-style-plugins \
+#    thunderbird xul-ext-lightning \
+#    tldr \
+#    traffic-cop \
+
+#    gnome-software-plugin-snap \
 
 $DEBIAN_NONINTERACTIVE bash -c "apt-get $YES install \
     aisleriot \
@@ -352,7 +356,6 @@ $DEBIAN_NONINTERACTIVE bash -c "apt-get $YES install \
     exfat-fuse \
     extundelete \
     firefox-esr \
-        webext-ublock-origin-firefox \
     flatpak \
     font-manager \
     fonts-crosextra-caladea \
@@ -381,11 +384,9 @@ $DEBIAN_NONINTERACTIVE bash -c "apt-get $YES install \
     gnome-font-viewer \
     gnome-logs \
     gnome-maps \
-    gnome-nettool \
     gnome-screenshot \
     gnome-software \
         gnome-software-plugin-flatpak \
-        gnome-software-plugin-snap \
     gnome-system-monitor \
     gparted \
     grsync \
@@ -406,18 +407,18 @@ $DEBIAN_NONINTERACTIVE bash -c "apt-get $YES install \
     libdvd-pkg \
     libreoffice \
         libreoffice-sdbc-hsqldb \
+        hunspell-en-ca \
+        libreoffice-lightproof-en \
     libtext-pdf-perl \
     meld \
     mkisofs \
     modem-manager-gui \
     mtp-tools \
     ncdu \
-    neofetch \
     nethogs \
     net-tools \
     pandoc \
     pngcrush \
-    qt5-style-plugins \
     redshift-gtk \
     rhythmbox \
     shotcut \
@@ -431,11 +432,9 @@ $DEBIAN_NONINTERACTIVE bash -c "apt-get $YES install \
     sysstat \
     teckit \
     testdisk \
-    thunderbird xul-ext-lightning \
-    tldr \
+    thunderbird \
     tlp \
     traceroute \
-    traffic-cop \
     ttf-mscorefonts-installer \
     ubuntu-restricted-extras \
     uget uget-integrator \

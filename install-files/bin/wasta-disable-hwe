@@ -91,7 +91,7 @@ echo "========================================================================="
 echo "=== Wasta-Linux Disable HWE Support ====================================="
 echo "========================================================================="
 echo
-echo "Ubuntu 24.04+ auto-enables the HWE stack for their .0 ISOs, which"
+echo "Ubuntu 26.04 auto-enables the HWE stack for their .0 ISOs, which"
 echo "means the kernel will be upgraded between major versions for newer"
 echo "hardware support. However, this can lead to working systems having"
 echo "hardware issues (wifi, graphics, Virtualbox support, etc) when the"
@@ -121,9 +121,9 @@ then
         linux-generic"
 
     $DEBIAN_NONINTERACTIVE bash -c "apt-get $YES purge \
-        linux-generic-hwe-24.04 \
-        linux-headers-generic-hwe-24.04 \
-        linux-image-generic-hwe-24.04"
+        linux-generic-hwe-26.04 \
+        linux-headers-generic-hwe-26.04 \
+        linux-image-generic-hwe-26.04"
 #    $DEBIAN_NONINTERACTIVE bash -c "apt-get $YES purge \
 #        linux-hwe-*headers-6.x* \
 #        linux-image-6.x*"
@@ -133,7 +133,7 @@ else
     echo "*** ENABLING HWE Support..."
     echo
     $DEBIAN_NONINTERACTIVE bash -c "apt-get $YES install \
-        linux-generic-hwe-24.04"
+        linux-generic-hwe-26.04"
 
     $DEBIAN_NONINTERACTIVE bash -c "apt-get $YES purge \
         linux-generic \

@@ -208,7 +208,6 @@ echo
 # bloom-desktop art-of-reading3: sil bloom N/A for 22.04
 # bookletimposer: pdf booklet / imposition tool
 # brasero: CD/DVD burner
-# calibre: e-book reader, utility
 # catfish: more in-depth search than nemo gives (gnome-search-tool not available)
 # cheese: webcam recorder, picture taker
 # cifs-utils: "common internet filesystem utils" for fileshare utilities, etc.
@@ -343,7 +342,6 @@ $DEBIAN_NONINTERACTIVE bash -c "apt-get $YES install \
     audacity lame \
     bookletimposer \
     brasero \
-    calibre \
     catfish \
     cheese \
     cifs-utils \

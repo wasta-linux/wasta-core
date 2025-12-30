@@ -311,7 +311,6 @@ echo
 # uptimed: terminal - provides "uprecords"
 # vim-tiny: terminal - text editor (don't want FULL vim or else in main menu)
 # vlc: play any audio or video files
-# wasta-backup: GUI for rdiff-backup
 # wasta-ibus: wasta customization of ibus
 # wasta-menus: applicationmenu limiting system
 # wasta-offline wasta-offline-setup: offline updates and installs
@@ -333,8 +332,9 @@ echo
 #    thunderbird xul-ext-lightning \
 #    tldr \
 #    traffic-cop \
+#    wasta-backup \  #needs deprecated cmdline calls
 
-#    gnome-software-plugin-snap \
+#    gnome-software-plugin-snap \  # just avoiding snapd re-installs during testing/development
 
 $DEBIAN_NONINTERACTIVE bash -c "apt-get $YES install \
     aisleriot \
@@ -441,7 +441,6 @@ $DEBIAN_NONINTERACTIVE bash -c "apt-get $YES install \
     uptimed \
     vim-tiny \
     vlc \
-    wasta-backup \
     wasta-ibus \
     wasta-menus \
     wasta-offline wasta-offline-setup \
